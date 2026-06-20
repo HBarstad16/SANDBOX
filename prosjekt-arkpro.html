@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ARKPRO — Prosjekt — Typos</title>
+<meta name="description" content="ARKPRO – skreddersydd nettside og visuell profil av Typos.">
+<link rel="icon" type="image/svg+xml" href="typos-mark-orange.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script>
+(function(){var h=document.documentElement;h.className+=' js';
+ try{var th=localStorage.getItem('typos-theme');if(th)h.setAttribute('data-theme',th);}catch(e){}})();
+</script>
+</head>
+<body data-page="project">
+
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Typos – hjem">TYPOS<span class="caret">‸</span></a>
+    <div class="header-tools">
+      <button class="tool lang-toggle" id="langToggle" aria-label="Bytt språk / Switch language">
+        <span class="lang-opt is-active" data-lang="no">NO</span><span class="lang-sep">/</span><span class="lang-opt" data-lang="en">EN</span>
+      </button>
+      <button class="tool theme-toggle" id="themeToggle" aria-label="Bytt tema" aria-pressed="false"><span class="theme-dot"></span></button>
+      <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="overlayMenu"><span data-i18n="nav.menu">Meny</span></button>
+    </div>
+  </header>
+
+  <nav class="overlay" id="overlayMenu" aria-hidden="true" aria-label="Hovedmeny">
+    <div class="overlay-inner">
+      <ul class="overlay-nav">
+        <li><a href="index.html"><span class="idx">01</span><span data-i18n="nav.home">Hjem</span></a></li>
+        <li><a href="tjenester.html"><span class="idx">02</span><span data-i18n="nav.services">Tjenester</span></a></li>
+        <li><a href="prosjekter.html"><span class="idx">03</span><span data-i18n="nav.projects">Prosjekter</span></a></li>
+        <li><a href="om-oss.html"><span class="idx">04</span><span data-i18n="nav.about">Om oss</span></a></li>
+        <li><a href="kontakt.html"><span class="idx">05</span><span data-i18n="nav.contact">Kontakt</span></a></li>
+      </ul>
+      <div class="overlay-meta">
+        <div class="col"><span class="label" data-i18n="contact.label">Kontakt</span>
+          <a href="mailto:hei@typos.no">hei@typos.no</a><a href="tel:+4740000000">+47 400 00 000</a></div>
+        <div class="col"><span class="label" data-i18n="social.label">Følg oss</span>
+          <a href="#" rel="noopener">Instagram</a><a href="#" rel="noopener">LinkedIn</a><a href="#" rel="noopener">Behance</a></div>
+        <div class="col"><span class="label" data-i18n="studio.label">Studio</span>
+          <span data-i18n="studio.addr">Sandnes, Rogaland</span></div>
+      </div>
+    </div>
+    <div class="overlay-foot">
+      <span>TYPOS — 2025</span>
+      <button class="overlay-close" id="menuClose" aria-label="Lukk meny"><span data-i18n="nav.close">Lukk</span></button>
+    </div>
+  </nav>
+
+  <!-- ===== Case hero ===== -->
+  <section class="case-hero">
+    <div class="wrap">
+      <a class="back-link" href="prosjekter.html"><span aria-hidden="true">←</span> <span data-i18n="proj.back">Alle prosjekter</span></a>
+      <p class="eyebrow" data-i18n="proj1.meta">Grafisk design · 2026</p>
+      <h1 data-i18n="arkpro.title">ARKPRO<span class="caret">‸</span></h1>
+      <p class="lede-intro" data-i18n="arkpro.tagline">En skreddersydd nettside og visuell profil for et selskap som bygger med presisjon.</p>
+    </div>
+  </section>
+
+  <!-- ===== Cover-bilde ===== -->
+  <section class="case-cover">
+    <div class="wrap">
+      <div class="case-cover-vis" data-reveal><span class="glyph">A</span></div>
+    </div>
+  </section>
+
+  <!-- ===== Fakta + intro ===== -->
+  <section class="section">
+    <div class="wrap">
+      <div class="split">
+        <div data-reveal>
+          <p class="lede"><span data-i18n="arkpro.lede">ARKPRO trengte et digitalt ansikt like solid som arbeidet de leverer. Vi bygde en rask, håndkodet nettside med en tydelig visuell profil – fra første skisse til lansering.</span></p>
+        </div>
+        <div class="prose" data-reveal>
+          <p data-i18n="arkpro.p1">Vi startet med å forstå hvem ARKPRO er og hvem de snakker til. Deretter formet vi en nettside som er enkel å navigere, lynrask å laste og bygget for å bli funnet i søk.</p>
+          <div class="case-facts">
+            <div class="stat"><div class="n" data-i18n="arkpro.f1n">2026</div><div class="l" data-i18n="arkpro.f1l">År</div></div>
+            <div class="stat"><div class="n" data-i18n="arkpro.f2n">Nettside</div><div class="l" data-i18n="arkpro.f2l">Leveranse</div></div>
+            <div class="stat"><div class="n" data-i18n="arkpro.f3n">SEO</div><div class="l" data-i18n="arkpro.f3l">+ Profil</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Hva vi gjorde ===== -->
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head" data-reveal>
+        <h2 data-i18n="arkpro.workTitle">Hva vi gjorde</h2>
+      </div>
+      <ol class="story-track">
+        <li class="story-step" data-reveal>
+          <span class="step-idx">01</span>
+          <div class="step-body">
+            <h3 data-i18n="arkpro.w1t">Visuell profil</h3>
+            <p data-i18n="arkpro.w1d">Farger, typografi og en tydelig tone som skiller ARKPRO fra mengden.</p>
+          </div>
+        </li>
+        <li class="story-step" data-reveal>
+          <span class="step-idx">02</span>
+          <div class="step-body">
+            <h3 data-i18n="arkpro.w2t">Skreddersydd nettside</h3>
+            <p data-i18n="arkpro.w2d">Håndkodet fra bunnen, ingen mal. Rask, ryddig og bygget rundt det ARKPRO faktisk trenger.</p>
+          </div>
+        </li>
+        <li class="story-step" data-reveal>
+          <span class="step-idx">03</span>
+          <div class="step-body">
+            <h3 data-i18n="arkpro.w3t">Synlig i søk</h3>
+            <p data-i18n="arkpro.w3d">Teknisk SEO og struktur som gjør at riktige kunder finner ARKPRO på nett.</p>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="cta-band" data-reveal>
+    <div class="wrap">
+      <span class="sub" data-i18n="cta.sub">Har du et prosjekt?</span>
+      <a href="kontakt.html"><span data-i18n="cta.line">La oss prate</span><span class="caret">‸</span></a>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="footer-top">
+      <div class="footer-mark">TYPOS<span class="caret">‸</span></div>
+      <div class="footer-cols">
+        <div><p class="label" data-i18n="foot.contact">Kontakt</p>
+          <a href="mailto:hei@typos.no">hei@typos.no</a><a href="tel:+4740000000">+47 400 00 000</a>
+          <span data-i18n="studio.addr">Sandnes, Rogaland</span></div>
+        <div><p class="label" data-i18n="foot.menu">Meny</p>
+          <a href="tjenester.html" data-i18n="nav.services">Tjenester</a><a href="prosjekter.html" data-i18n="nav.projects">Prosjekter</a>
+          <a href="om-oss.html" data-i18n="nav.about">Om oss</a><a href="kontakt.html" data-i18n="nav.contact">Kontakt</a></div>
+        <div><p class="label" data-i18n="foot.social">Følg oss</p>
+          <a href="#" rel="noopener">Instagram</a><a href="#" rel="noopener">LinkedIn</a><a href="#" rel="noopener">Behance</a></div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span data-i18n="foot.rights">© 2025 Typos · Grafisk design</span>
+      <span data-i18n="foot.made">Laget med vilje i Sandnes</span>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

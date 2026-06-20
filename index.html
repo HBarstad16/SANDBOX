@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="no" data-home>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Typos — Grafisk designstudio</title>
+<meta name="description" content="Typos er et grafisk designstudio i Sandnes. Skreddersydde nettsider, SEO og 3D-modeller for merkevarer som vil bli lagt merke til.">
+<link rel="icon" type="image/svg+xml" href="typos-mark-orange.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Typos",
+  "alternateName": "Typos — Grafisk designstudio",
+  "url": "https://typos.no",
+  "logo": "https://typos.no/typos-mark-orange.svg",
+  "description": "Grafisk designstudio i Sandnes. Skreddersydde nettsider, SEO og 3D-modeller.",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Sandnes",
+    "addressRegion": "Rogaland",
+    "addressCountry": "NO"
+  },
+  "email": "hei@typos.no"
+}
+</script>
+<script>
+(function(){var h=document.documentElement;h.className+=' js';
+ try{var th=localStorage.getItem('typos-theme');if(th)h.setAttribute('data-theme',th);}catch(e){}
+ var ok=!matchMedia('(prefers-reduced-motion:reduce)').matches;
+ if(h.hasAttribute('data-home')&&ok)h.classList.add('booting');})();
+</script>
+</head>
+<body data-page="home">
+
+  <!-- ===== Header ===== -->
+  <header class="site-header" data-build="0">
+    <a class="brand" href="index.html" aria-label="Typos – hjem">TYPOS<span class="caret">‸</span></a>
+    <div class="header-tools">
+      <button class="tool lang-toggle" id="langToggle" aria-label="Bytt språk / Switch language">
+        <span class="lang-opt is-active" data-lang="no">NO</span><span class="lang-sep">/</span><span class="lang-opt" data-lang="en">EN</span>
+      </button>
+      <button class="tool theme-toggle" id="themeToggle" aria-label="Bytt tema" aria-pressed="false"><span class="theme-dot"></span></button>
+      <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="overlayMenu"><span data-i18n="nav.menu">Meny</span></button>
+    </div>
+  </header>
+
+  <!-- ===== Overlay-meny ===== -->
+  <nav class="overlay" id="overlayMenu" aria-hidden="true" aria-label="Hovedmeny">
+    <div class="overlay-inner">
+      <ul class="overlay-nav">
+        <li><a href="index.html"><span class="idx">01</span><span data-i18n="nav.home">Hjem</span></a></li>
+        <li><a href="tjenester.html"><span class="idx">02</span><span data-i18n="nav.services">Tjenester</span></a></li>
+        <li><a href="prosjekter.html"><span class="idx">03</span><span data-i18n="nav.projects">Prosjekter</span></a></li>
+        <li><a href="om-oss.html"><span class="idx">04</span><span data-i18n="nav.about">Om oss</span></a></li>
+        <li><a href="kontakt.html"><span class="idx">05</span><span data-i18n="nav.contact">Kontakt</span></a></li>
+      </ul>
+      <div class="overlay-meta">
+        <div class="col">
+          <span class="label" data-i18n="contact.label">Kontakt</span>
+          <a href="mailto:hei@typos.no">hei@typos.no</a>
+          <a href="tel:+4740000000">+47 400 00 000</a>
+        </div>
+        <div class="col">
+          <span class="label" data-i18n="social.label">Følg oss</span>
+          <a href="#" target="_blank" rel="noopener">Instagram</a>
+          <a href="#" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="#" target="_blank" rel="noopener">Behance</a>
+        </div>
+        <div class="col">
+          <span class="label" data-i18n="studio.label">Studio</span>
+          <span data-i18n="studio.addr">Sandnes, Rogaland</span>
+        </div>
+      </div>
+    </div>
+    <div class="overlay-foot">
+      <span>TYPOS — 2025</span>
+      <button class="overlay-close" id="menuClose" aria-label="Lukk meny"><span data-i18n="nav.close">Lukk</span></button>
+    </div>
+  </nav>
+
+  <!-- ===== Hero / Showreel ===== -->
+  <section class="hero">
+    <div class="hero-showreel">
+      <!-- Showreel: legg din egen film i assets/showreel.mp4 (og evt. assets/poster.jpg).
+           Den statiske gradient-fallbacken vises bak om videoen mangler. -->
+      <div class="reel-fallback" role="img" aria-label="Showreel"></div>
+      <video class="reel-video" autoplay muted loop playsinline preload="auto"
+             poster="assets/poster.jpg" aria-hidden="true">
+        <source src="assets/showreel.mp4" type="video/mp4">
+      </video>
+    </div>
+
+    <p class="eyebrow hero-eyebrow" data-build="1" data-i18n="home.eyebrow">Grafisk designstudio — Sandnes</p>
+    <h1 class="wordmark" data-build="2">TYPOS<span class="caret">‸</span></h1>
+    <p class="hero-kinetic" data-build="3">
+      <span data-i18n="home.kineticPre">Vi lager</span>
+      <span class="rotator">design</span><span class="type-cursor" aria-hidden="true"></span>
+    </p>
+
+    <div class="hero-foot" data-build="4">
+      <p data-i18n="home.heroText">Vi tar design på alvor – og oss selv litt mindre. Skreddersydde nettsider, med optimalisering og 3D for merkevarer som vil bli lagt merke til.</p>
+      <span class="scrollcue" data-i18n="home.scroll">Bla</span>
+    </div>
+  </section>
+
+  <div class="buildlog" id="buildlog" aria-hidden="true"></div>
+
+  <!-- ===== Tjenester (teaser) ===== -->
+  <section class="section" id="tjenester">
+    <div class="wrap">
+      <div class="section-head" data-reveal>
+        <h2 data-i18n="svc.title">Hva vi gjør best</h2>
+        <p class="eyebrow" data-i18n="svc.intro">Hva vi spesialiserer oss på.</p>
+      </div>
+
+      <div class="svc-list">
+        <a class="svc" href="tjenester.html#nettsider" data-reveal>
+          <span class="num">01</span>
+          <div><h3 data-i18n="svc.web.t">Skreddersydde nettsider</h3>
+            <p class="svc-desc" data-i18n="svc.web.d">Håndkodede, raske nettsider bygget fra bunnen – ikke maler.</p></div>
+          <span class="arrow">↗</span>
+        </a>
+        <a class="svc" href="tjenester.html#seo" data-reveal>
+          <span class="num">02</span>
+          <div><h3 data-i18n="svc.seo.t">Søkemotoroptimalisering</h3>
+            <p class="svc-desc" data-i18n="svc.seo.d">Teknisk SEO, innhold og struktur som gjør at folk faktisk finner deg.</p></div>
+          <span class="arrow">↗</span>
+        </a>
+        <a class="svc" href="tjenester.html#3d" data-reveal>
+          <span class="num">03</span>
+          <div><h3 data-i18n="svc.3d.t">3D-modeller</h3>
+            <p class="svc-desc" data-i18n="svc.3d.d">Produktvisualisering, animasjon og 3D som gir flate merkevarer dybde.</p></div>
+          <span class="soon-tag" data-i18n="svc.soonTag">Snart</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Marquee ===== -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>Visuell identitet</span><span>Nettsider</span><span>SEO</span><span>3D</span><span>Logo</span><span>Art direction</span>
+      <span>Visuell identitet</span><span>Nettsider</span><span>SEO</span><span>3D</span><span>Logo</span><span>Art direction</span>
+    </div>
+  </div>
+
+  <!-- ===== Prosjekt (teaser) ===== -->
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head" data-reveal>
+        <h2 data-i18n="proj.title">Utvalgt arbeid</h2>
+      </div>
+      <div class="proj-grid">
+        <a class="proj" href="prosjekter.html" data-reveal>
+          <div class="proj-vis"><span class="glyph">N</span></div>
+          <div class="proj-body">
+            <span class="meta" data-i18n="proj1.meta">Grafisk Design · 2026</span>
+            <h3 data-i18n="proj1.title">ARKPRO</h3>
+          </div>
+        </a>
+        <div class="proj-soon" data-reveal data-i18n="proj.soon">Flere prosjekter er på vei. Vi er et ungt studio – dette er bare starten.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CTA ===== -->
+  <section class="cta-band" data-reveal>
+    <div class="wrap">
+      <span class="sub" data-i18n="cta.sub">Har du et prosjekt?</span>
+      <a href="kontakt.html"><span data-i18n="cta.line">La oss prate</span><span class="caret">‸</span></a>
+    </div>
+  </section>
+
+  <!-- ===== Footer ===== -->
+  <footer class="site-footer">
+    <div class="footer-top">
+      <div class="footer-mark">TYPOS<span class="caret">‸</span></div>
+      <div class="footer-cols">
+        <div>
+          <p class="label" data-i18n="foot.contact">Kontakt</p>
+          <a href="mailto:hei@typos.no">hei@typos.no</a>
+          <a href="tel:+4740000000">+47 400 00 000</a>
+          <span data-i18n="studio.addr">Sandnes, Rogaland</span>
+        </div>
+        <div>
+          <p class="label" data-i18n="foot.menu">Meny</p>
+          <a href="tjenester.html" data-i18n="nav.services">Tjenester</a>
+          <a href="prosjekter.html" data-i18n="nav.projects">Prosjekter</a>
+          <a href="om-oss.html" data-i18n="nav.about">Om oss</a>
+          <a href="kontakt.html" data-i18n="nav.contact">Kontakt</a>
+        </div>
+        <div>
+          <p class="label" data-i18n="foot.social">Følg oss</p>
+          <a href="#" target="_blank" rel="noopener">Instagram</a>
+          <a href="#" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="#" target="_blank" rel="noopener">Behance</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span data-i18n="foot.rights">© 2025 Typos · Grafisk design</span>
+      <span data-i18n="foot.made">Laget med vilje i Sandnes</span>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

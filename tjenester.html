@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tjenester — Typos</title>
+<meta name="description" content="Skreddersydde nettsider, søkemotoroptimalisering og 3D-modeller fra Typos.">
+<link rel="icon" type="image/svg+xml" href="typos-mark-orange.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script>
+(function(){var h=document.documentElement;h.className+=' js';
+ try{var th=localStorage.getItem('typos-theme');if(th)h.setAttribute('data-theme',th);}catch(e){}})();
+</script>
+</head>
+<body data-page="services">
+
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Typos – hjem">TYPOS<span class="caret">‸</span></a>
+    <div class="header-tools">
+      <button class="tool lang-toggle" id="langToggle" aria-label="Bytt språk / Switch language">
+        <span class="lang-opt is-active" data-lang="no">NO</span><span class="lang-sep">/</span><span class="lang-opt" data-lang="en">EN</span>
+      </button>
+      <button class="tool theme-toggle" id="themeToggle" aria-label="Bytt tema" aria-pressed="false"><span class="theme-dot"></span></button>
+      <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="overlayMenu"><span data-i18n="nav.menu">Meny</span></button>
+    </div>
+  </header>
+
+  <nav class="overlay" id="overlayMenu" aria-hidden="true" aria-label="Hovedmeny">
+    <div class="overlay-inner">
+      <ul class="overlay-nav">
+        <li><a href="index.html"><span class="idx">01</span><span data-i18n="nav.home">Hjem</span></a></li>
+        <li><a href="tjenester.html"><span class="idx">02</span><span data-i18n="nav.services">Tjenester</span></a></li>
+        <li><a href="prosjekter.html"><span class="idx">03</span><span data-i18n="nav.projects">Prosjekter</span></a></li>
+        <li><a href="om-oss.html"><span class="idx">04</span><span data-i18n="nav.about">Om oss</span></a></li>
+        <li><a href="kontakt.html"><span class="idx">05</span><span data-i18n="nav.contact">Kontakt</span></a></li>
+      </ul>
+      <div class="overlay-meta">
+        <div class="col"><span class="label" data-i18n="contact.label">Kontakt</span>
+          <a href="mailto:hei@typos.no">hei@typos.no</a><a href="tel:+4740000000">+47 400 00 000</a></div>
+        <div class="col"><span class="label" data-i18n="social.label">Følg oss</span>
+          <a href="#" rel="noopener">Instagram</a><a href="#" rel="noopener">LinkedIn</a><a href="#" rel="noopener">Behance</a></div>
+        <div class="col"><span class="label" data-i18n="studio.label">Studio</span>
+          <span data-i18n="studio.addr">Sandnes, Rogaland</span></div>
+      </div>
+    </div>
+    <div class="overlay-foot">
+      <span>TYPOS — 2025</span>
+      <button class="overlay-close" id="menuClose" aria-label="Lukk meny"><span data-i18n="nav.close">Lukk</span></button>
+    </div>
+  </nav>
+
+  <!-- ===== Page hero ===== -->
+  <section class="page-hero">
+    <div class="wrap">
+      <p class="eyebrow" data-i18n="svc.title">Hva vi gjør best</p>
+      <h1 data-i18n="svc.pageLede">Tre ting vi gjør skikkelig, framfor ti ting halvveis.</h1>
+    </div>
+  </section>
+
+  <!-- ===== Tjeneste-oversikt (hopp-meny) ===== -->
+  <section class="section svc-overview-sec">
+    <div class="wrap">
+      <div class="svc-list">
+        <a class="svc" href="#nettsider" data-reveal>
+          <span class="num">01</span>
+          <div>
+            <h3 data-i18n="svc.web.t">Skreddersydde nettsider</h3>
+            <p class="svc-desc" data-i18n="svc.web.d">Håndkodede, raske nettsider bygget fra bunnen – ikke maler. Design, utvikling og lansering.</p>
+          </div>
+          <span class="arrow">↓</span>
+        </a>
+        <a class="svc" href="#seo" data-reveal>
+          <span class="num">02</span>
+          <div>
+            <h3 data-i18n="svc.seo.t">Søkemotoroptimalisering</h3>
+            <p class="svc-desc" data-i18n="svc.seo.d">Teknisk SEO, innhold og struktur som gjør at folk faktisk finner deg.</p>
+          </div>
+          <span class="arrow">↓</span>
+        </a>
+        <a class="svc" href="#3d" data-reveal>
+          <span class="num">03</span>
+          <div>
+            <h3 data-i18n="svc.3d.t">3D-modeller <span class="wip-pill" data-i18n="svc.soonTag">Snart</span></h3>
+            <p class="svc-desc" data-i18n="svc.3d.d">Produktvisualisering, animasjon og 3D som gir flate merkevarer dybde.</p>
+          </div>
+          <span class="arrow">↓</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Tjeneste 01 — Nettsider (storyline) ===== -->
+  <section class="svc-story" id="nettsider">
+    <div class="wrap">
+      <header class="story-head" data-reveal>
+        <span class="story-num">01</span>
+        <div>
+          <h2 data-i18n="svc.web.t">Skreddersydde nettsider</h2>
+          <p class="lede" data-i18n="svc.web.lede">En nettside er ikke en mal du fyller ut. Den er merkevaren din, bygget fra bunnen – akkurat slik du vil ha den.</p>
+        </div>
+      </header>
+
+      <ol class="story-track">
+        <li class="story-step" data-reveal>
+          <span class="step-idx">01</span>
+          <div class="step-body">
+            <h3 data-i18n="svc.web.s1t">Akkurat slik du ønsker den</h3>
+            <p data-i18n="svc.web.s1d">Vi spesiallager hver nettside fra grunnen av – ingen ferdigmaler, ingen «omtrent». Du forteller hvordan du ser den for deg, vi tegner og koder den nøyaktig dit. Resultatet er unikt for deg, ikke gjenbrukt fra hundre andre.</p>
+          </div>
+        </li>
+        <li class="story-step" data-reveal>
+          <span class="step-idx">02</span>
+          <div class="step-body">
+            <h3 data-i18n="svc.web.s2t">Mye rimeligere enn et byrå</h3>
+            <p data-i18n="svc.web.s2d">Vi er et lite, slankt studio uten dyre mellomledd. Det betyr at det er langt billigere å lage nettside med Typos enn hos et tradisjonelt designbyrå – du betaler for arbeidet, ikke for et stort kontor.</p>
+          </div>
+        </li>
+        <li class="story-step" data-reveal>
+          <span class="step-idx">03</span>
+          <div class="step-body">
+            <h3 data-i18n="svc.web.s3t">Vi hører på deg – og bryr oss om kvalitet</h3>
+            <p data-i18n="svc.web.s3d">Du snakker direkte med personen som faktisk lager nettsiden. Vi lytter til hva du trenger, og leverer ikke før detaljene sitter. Kvalitet er ikke et tillegg hos oss – det er hele poenget.</p>
+          </div>
+        </li>
+      </ol>
+
+      <a class="story-cta" href="kontakt.html" data-reveal>
+        <span data-i18n="svc.web.cta">Få nettsiden din bygget</span><span class="caret">‸</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- ===== Tjeneste 02 — SEO (storyline) ===== -->
+  <section class="svc-story alt" id="seo">
+    <div class="wrap">
+      <header class="story-head" data-reveal>
+        <span class="story-num">02</span>
+        <div>
+          <h2 data-i18n="svc.seo.t">Søkemotoroptimalisering</h2>
+          <p class="lede" data-i18n="svc.seo.lede">Den fineste nettsiden er verdiløs hvis ingen finner den. Vi sørger for at folk faktisk ser nettsiden din.</p>
+        </div>
+      </header>
+
+      <ol class="story-track">
+        <li class="story-step" data-reveal>
+          <span class="step-idx">01</span>
+          <div class="step-body">
+            <h3 data-i18n="svc.seo.s1t">Vi gjør at folk faktisk ser nettsiden din</h3>
+            <p data-i18n="svc.seo.s1d">Vi bygger nettsiden så den dukker opp når kundene dine søker. Riktig struktur, riktige ord og rask lasting gjør at du blir funnet av de som leter etter akkurat det du tilbyr.</p>
+          </div>
+        </li>
+        <li class="story-step" data-reveal>
+          <span class="step-idx">02</span>
+          <div class="step-body">
+            <h3 data-i18n="svc.seo.s2t">Teknikk som Google liker</h3>
+            <p data-i18n="svc.seo.s2d">Ren kode, mobiltilpasning, fart og riktig oppmerking. Vi tar oss av det tekniske under panseret som avgjør hvor høyt du havner i søkeresultatene.</p>
+          </div>
+        </li>
+        <li class="story-step" data-reveal>
+          <span class="step-idx">03</span>
+          <div class="step-body">
+            <h3 data-i18n="svc.seo.s3t">Innhold som svarer på det folk lurer på</h3>
+            <p data-i18n="svc.seo.s3d">Vi hjelper deg å si det riktige på den riktige måten, slik at både søkemotorene og menneskene forstår hvorfor de skal velge deg.</p>
+          </div>
+        </li>
+      </ol>
+
+      <a class="story-cta" href="kontakt.html" data-reveal>
+        <span data-i18n="svc.seo.cta">La folk finne deg</span><span class="caret">‸</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- ===== Tjeneste 03 — 3D (Work in progress) ===== -->
+  <section class="svc-story wip" id="3d">
+    <div class="wrap">
+      <header class="story-head" data-reveal>
+        <span class="story-num">03</span>
+        <div>
+          <h2>
+            <span data-i18n="svc.3d.t">3D-modeller</span>
+            <span class="wip-pill" data-i18n="svc.3d.wip">Work in progress</span>
+          </h2>
+          <p class="lede" data-i18n="svc.3d.lede">Produktvisualisering, animasjon og 3D som gir flate merkevarer dybde.</p>
+        </div>
+      </header>
+
+      <div class="wip-panel" data-reveal>
+        <div class="wip-bar"><span class="wip-fill"></span></div>
+        <h3 data-i18n="svc.3d.wipTitle">Vi bygger dette akkurat nå</h3>
+        <p data-i18n="svc.3d.wipText">3D er en tjeneste vi utvikler og vil tilby i fremtiden – produktvisualisering, animasjon og modeller som løfter merkevaren fra flate bilder til noe du nesten kan ta på. Vil du være blant de første som får prøve det?</p>
+        <a class="story-cta" href="kontakt.html">
+          <span data-i18n="svc.3d.cta">Meld interesse</span><span class="caret">‸</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>Visuell identitet</span><span>Nettsider</span><span>SEO</span><span>3D</span><span>Logo</span><span>Art direction</span>
+      <span>Visuell identitet</span><span>Nettsider</span><span>SEO</span><span>3D</span><span>Logo</span><span>Art direction</span>
+    </div>
+  </div>
+
+  <section class="cta-band" data-reveal>
+    <div class="wrap">
+      <span class="sub" data-i18n="cta.sub">Har du et prosjekt?</span>
+      <a href="kontakt.html"><span data-i18n="cta.line">La oss prate</span><span class="caret">‸</span></a>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="footer-top">
+      <div class="footer-mark">TYPOS<span class="caret">‸</span></div>
+      <div class="footer-cols">
+        <div><p class="label" data-i18n="foot.contact">Kontakt</p>
+          <a href="mailto:hei@typos.no">hei@typos.no</a><a href="tel:+4740000000">+47 400 00 000</a>
+          <span data-i18n="studio.addr">Sandnes, Rogaland</span></div>
+        <div><p class="label" data-i18n="foot.menu">Meny</p>
+          <a href="tjenester.html" data-i18n="nav.services">Tjenester</a><a href="prosjekter.html" data-i18n="nav.projects">Prosjekter</a>
+          <a href="om-oss.html" data-i18n="nav.about">Om oss</a><a href="kontakt.html" data-i18n="nav.contact">Kontakt</a></div>
+        <div><p class="label" data-i18n="foot.social">Følg oss</p>
+          <a href="#" rel="noopener">Instagram</a><a href="#" rel="noopener">LinkedIn</a><a href="#" rel="noopener">Behance</a></div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span data-i18n="foot.rights">© 2025 Typos · Grafisk design</span>
+      <span data-i18n="foot.made">Laget med vilje i Sandnes</span>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
